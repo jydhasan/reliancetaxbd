@@ -281,3 +281,6 @@ summary::marker{color:#b9840f}
 @media(prefers-reduced-motion:reduce){
   .card,.post-card,.btn,details{transition:none!important}
 }
+
+/* Keep blog thumbnails clean; service icon tiles apply to service cards only. */
+.grid.three>.card.post-card h3::before{display:none}
