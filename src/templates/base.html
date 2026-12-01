@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{site_name}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta name="theme-color" content="#0b3d2e">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"{{site_name}}","description":"{{tagline}}","url":"{{site_url}}","telephone":"{{phone_link}}","email":"{{email}}","areaServed":"BD","address":{"@type":"PostalAddress","addressCountry":"BD","addressLocality":"Dhaka"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true">R</span><span>Reliance <b>Tax BD</b></span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="/" {{nav_home}}>Home</a>
+      <a href="/services/" {{nav_services}}>Services</a>
+      <a href="/blog/" {{nav_blog}}>Blog</a>
+      <a href="/about/" {{nav_about}}>About</a>
+      <a href="/contact/" {{nav_contact}}>Contact</a>
+      <a class="btn btn-sm" href="/contact/">Free consultation</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+{{content}}
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="brand-foot">Reliance <b>Tax BD</b></p>
+      <p>{{tagline}}. Run by three ICAB students who like making tax simple.</p>
+    </div>
+    <div>
+      <p class="foot-h">Explore</p>
+      <ul>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/about/">About us</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="foot-h">Get in touch</p>
+      <ul>
+        <li><a href="tel:{{phone_link}}">{{phone}}</a></li>
+        <li><a href="https://wa.me/{{whatsapp}}">WhatsApp</a></li>
+        <li><a href="mailto:{{email}}">{{email}}</a></li>
+        <li>{{address}}</li>
+        <li>{{hours}}</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap legal">
+    <p>Disclaimer: Content on this site is general information, not legal or professional advice. Tax and VAT rules change with every Finance Act; always confirm current rates and deadlines with the National Board of Revenue (nbr.gov.bd). Reliance Tax BD is run by ICAB students and is not a chartered accountancy firm.</p>
+    <p>&copy; <span id="yr">2026</span> {{site_name}}. All rights reserved.</p>
+  </div>
+</footer>
+<script src="/js/main.js" defer></script>
+</body>
+</html>

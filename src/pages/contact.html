@@ -1,0 +1,58 @@
+slug: contact
+nav: contact
+title: Contact & Free Consultation
+description: Book a free first consultation for income tax, company tax or VAT in Bangladesh. Reach Reliance Tax BD on WhatsApp, phone or email.
+---
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h1>Book your free consultation</h1>
+    <p class="lead">Tell us a little about your situation. We usually reply the same day.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap contact-grid">
+    <form id="contact-form" class="card form" novalidate>
+      <label>Your name
+        <input name="name" type="text" autocomplete="name" required>
+      </label>
+      <label>Phone / WhatsApp
+        <input name="phone" type="tel" autocomplete="tel" required>
+      </label>
+      <label>I need help with
+        <select name="service">
+          <option>Individual income tax return</option>
+          <option>TIN registration</option>
+          <option>Company income tax</option>
+          <option>VAT / BIN</option>
+          <option>AIT / TDS / VDS</option>
+          <option>Bookkeeping</option>
+          <option>Tax notice</option>
+          <option>Not sure yet</option>
+        </select>
+      </label>
+      <label>Message
+        <textarea name="message" rows="5" placeholder="Briefly describe your situation and any deadline."></textarea>
+      </label>
+      <p class="form-error" id="form-error" role="alert" hidden>Please add your name and phone number.</p>
+      <div class="actions">
+        <button class="btn" type="button" data-send="whatsapp">Send on WhatsApp</button>
+        <button class="btn btn-ghost" type="button" data-send="email">Send by email</button>
+      </div>
+      <p class="fine">This opens WhatsApp or your email app with your message ready to send. Nothing is stored on this website.</p>
+    </form>
+
+    <aside class="card info">
+      <h3>Reach us directly</h3>
+      <ul class="contact-list">
+        <li><span>Phone</span><a href="tel:{{phone_link}}">{{phone}}</a></li>
+        <li><span>WhatsApp</span><a href="https://wa.me/{{whatsapp}}">Message us</a></li>
+        <li><span>Email</span><a href="mailto:{{email}}">{{email}}</a></li>
+        <li><span>Location</span>{{address}}</li>
+        <li><span>Hours</span>{{hours}}</li>
+      </ul>
+      <p class="fine">Please do not send NID numbers, bank details or passwords in this form. We will ask for documents securely after the first call.</p>
+    </aside>
+  </div>
+</section>
