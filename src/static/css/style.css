@@ -258,6 +258,7 @@ summary::marker{color:#b9840f}
 .cta-band p{color:#d9ebe2}
 .cta-band .btn{box-shadow:0 8px 22px rgba(0,0,0,.16)}
 .team .avatar{width:82px;height:82px;background:linear-gradient(145deg,#0b7052,#073629);box-shadow:0 8px 18px rgba(7,54,41,.16)}
+.team img.avatar{display:block;object-fit:cover}
 .contact-grid .card{padding:clamp(1.3rem,3vw,2rem)}
 .form input,.form select,.form textarea{border-color:#d9dfd5;border-radius:12px}
 .form input:focus,.form select:focus,.form textarea:focus{outline:3px solid rgba(242,184,63,.25);border-color:#c18a20}
